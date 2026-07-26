@@ -17,7 +17,7 @@ This project was developed as part of my university Decision Support Systems cou
 - Decision Support Systems
 
 ## Project Files
-- KDS_Final.pdf – Project report and dashboard screenshots
+- decision-support.pdf – Project report and dashboard screenshots
 
 ## Skills Demonstrated
 - Decision Support Systems
